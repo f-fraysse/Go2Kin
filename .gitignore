@@ -1,0 +1,142 @@
+# Go2Kin Project .gitignore
+
+# Output files and recordings
+output/
+*.mp4
+*.MP4
+*.mov
+*.MOV
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Configuration files with sensitive data
+# (Keep config/ structure but ignore sensitive configs if any)
+config/sensitive_*
+config/local_*
+go2kin_config.json
+
+# Memory bank (project documentation - you may want to include this)
+# memory-bank/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# PyQt specific
+*.qrc
+*.ui~
+
+# Research data (uncomment if you want to ignore research data)
+# data/
+# trials/
+# calibration/
+# results/
+
+# Upstream Caliscope source (reference only)
+code/caliscope/
+
+# Calibration output (machine-specific)
+config/calibration/
+
+#design documents - for implementation only
+docs/redesign plan 13 03 2026.docx
+docs/redesign plan 16 03 2026.docx
+docs/redesign_plan_16_03_2026_updated.md
+docs/phase1_prompt.md
+docs/phase1b_prompt.md
+docs/phase2a_prompt.md
+docs/phase2b_prompt.md
+docs/phase3_prompt.md
+docs/phase4_prompt.md
+
+# setup specific camera configs
+config/cameras.json
+config/camera_profiles/profile_C3501326042700.json
+config/camera_profiles/profile_C3501326054100.json
+config/camera_profiles/profile_C3501326054460.json
+config/camera_profiles/profile_C3501326062418.json
+
+#batch file to launch from desktop
+Go2Kin.bat
+Go2Kin.ico
